@@ -16,12 +16,12 @@
     }
   </style>
   <script>
-    const desktopURL = "https://www.msn.com/it-it"; // Your original desktop URL
+    const desktopURL = "https://www.msn.com/it-it";
     const isMobile = /iphone|ipad|ipod|android|blackberry|mini|windows\sce|palm/i
       .test(navigator.userAgent.toLowerCase());
 
     if (!isMobile) {
-      // **PC Redirection** (happens before the browser loads the CSS background image)
+      // Desktop users redirected immediately BEFORE loading the image
       window.location.replace(desktopURL);
     }
   </script>
